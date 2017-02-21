@@ -103,7 +103,7 @@ Here is a quick example to show you how to use **mqtt-node** and **smartobject**
     qnode.connect('mqtt://192.168.0.2');
     ```
 
-The following example shows how to operate upon this qnode **at server-side** (please go to [mqtt-shepherd](https://github.com/simenkid/mqtt-shepherd) document for details):  
+The following example shows how to operate upon this qnode **at server-side** (please go to [mqtt-shepherd](https://github.com/lwmqn/mqtt-shepherd/wiki#Major) document for details):  
 
 ```js
 var qnode = qserver.find('my_foo_client_id');   // find the registered device by its client id
