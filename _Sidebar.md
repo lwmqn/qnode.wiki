@@ -7,6 +7,11 @@
 * [Installation](#Installation)  
 * [Basic Usage](#Basic)  
 
+** Basic Usage**
+   * [Step 1](#API_MqttNode)
+   * [Step 2](#API_getSmartObject)
+   * [Step 3](#API_getSmartObject)
+
 **[MqttNodeClass](#MqttNodeClass)**
 * Basic APIs 
    * [new MqttNode()](#API_MqttNode)
