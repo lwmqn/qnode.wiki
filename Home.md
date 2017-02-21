@@ -133,7 +133,7 @@ if (qnode) {
 
 Exposed by `require('mqtt-node')`  
 
-* This class is for you to create a LWMQN Client on a machine that can run node.js, such as such as [Linkit Smart 7688](http://home.labs.mediatek.com/hello7688/), [Raspberry Pi](https://www.raspberrypi.org/), [Beaglebone Black](http://beagleboard.org/BLACK), [Edison](http://www.intel.com/content/www/us/en/do-it-yourself/edison.html), and many more.  
+* This class is for you to create a LWMQN Client on a machine that can run node.js, such as [Linkit Smart 7688](http://home.labs.mediatek.com/hello7688/), [Raspberry Pi](https://www.raspberrypi.org/), [Beaglebone Black](http://beagleboard.org/BLACK), [Edison](http://www.intel.com/content/www/us/en/do-it-yourself/edison.html), and many more.  
 * It uses [SmartObject](https://github.com/PeterEB/smartobject) class as its fundamental of resource organization on devices. 
 
 <a name="API_MqttNode"></a>
