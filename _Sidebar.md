@@ -6,47 +6,40 @@
 * [Features](#Features)  
 * [Installation](#Installation)  
 * [Basic Usage](#Basic)  
-* [Quick Demo](#Demo)  
 
-**[Major Classes](#Major)**
-
-**[MqttShepherd Class](#MqttShepherdClass)**
-* APIs 
-    * [new MqttShepherd()](#API_MqttShepherd)
-    * [start()](#API_start)
-    * [stop()](#API_stop)
-    * [reset()](#API_reset)
-    * [permitJoin()](#API_permitJoin)
-    * [info()](#API_info)
-    * [list()](#API_list)
-    * [find()](#API_find)
-    * [findByMac()](#API_findByMac)
-    * [remove()](#API_remove)
-    * [announce()](#API_announce)
+**[MqttNodeClass](#MqttNodeClass)**
+* Basic APIs 
+   * [new MqttNode()](#API_MqttNode)
+   * [getSmartObject()](#API_getSmartObject)
+   * [isConnected()](#API_isConnected)
+   * [setDevAttrs() ](#API_setDevAttrs) -- _**Deprecated**_
+* Networking APIs 
+   * [connect()](#API_connect)
+   * [close()](#API_close)
+   * [register()](#API_register)
+   * [deregister()](#API_deregister)
+   * [update()](#API_update)
+   * [checkout()](#API_checkout)
+   * [checkin()](#API_checkin)
+   * [notify()](#API_notify)
+   * [ping()](#API_ping)
+* Generic MQTT Interfaces 
+   * [publish()](#API_publish)
+   * [subscribe()](#API_subscribe)
+   * [unsubscribe()](#API_unsubscribe)
 * Events  
-   * [ready](#EVT_ready)
-   * [error](#EVT_error)
-   * [permitJoining](#EVT_permit)
-   * [ind](#EVT_ind)
-   * [message](#EVT_message)
-
-**[MqttNode Class](#MqttNodeClass)**
-* APIs
-   * [readReq()](#API_readReq)
-   * [writeReq()](#API_writeReq)
-   * [executeReq()](#API_executeReq)
-   * [writeAttrsReq()](#API_writeAttrsReq)
-   * [discoverReq()](#API_discoverReq)
-   * [observeReq()](#API_observeReq)
-   * [pingReq()](#API_pingReq)
-   * [maintain()](#API_maintain)
-   * [dump()](#API_dump)
-
+   * ['registered'](#EVT_registered)
+   * ['deregistered'](#EVT_deregistered)
+   * ['login'](#EVT_login)
+   * ['logout'](#EVT_logout)
+   * ['offline'](#EVT_offline)
+   * ['reconnect'](#EVT_reconnect)
+   * ['message'](#EVT_message)
+   * ['error'](#EVT_error)
 
 **Advanced Topics**
 
    * [Message Encryption](#Encryption)  
-   * [Auth Policies](#Auth)  
 
 **Appendix**
 
