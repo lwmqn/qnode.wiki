@@ -35,15 +35,13 @@ Lightweight MQTT machine network ([**LWMQN**](http://lwmqn.github.io)) is an ope
 
 > $ npm install mqtt-node --save
   
-<a name="Basic"></a>
+<a name="Step1"></a>
 <br />
 ********************************************
 ## 4. Basic Usage
 
 Here is a quick example to show you how to use **mqtt-node** and **smartobject** on your machine node:  
 
-<a name="Step1"></a>
-<br />
 * **Step 1**: Import the modules and initialize two humidity sensors and one custom Object within the smart object `so`:
     ```js
     var MqttNode = require('mqtt-node'),
