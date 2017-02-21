@@ -103,7 +103,8 @@ Here is a quick example to show you how to use **mqtt-node** and **smartobject**
 
 <a name="Step3"></a>
 <br />
-* **Step 3**: Connect and register to a Server, that's it!
+* **Step 3**: Connect and register to a Server, that's it!  
+
     ```js
     qnode.connect('mqtt://192.168.0.2');
     ```
@@ -125,9 +126,10 @@ if (qnode) {
 }
 ```
   
-*************************************************
-
-### MqttNode Class
+<a name="MqttNodeClass"></a>
+<br />
+********************************************
+## 5. MqttNode Class
 
 Exposed by `require('mqtt-node')`  
   
