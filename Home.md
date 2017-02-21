@@ -80,7 +80,7 @@ Here is a quick example to show you how to use **mqtt-node** and **smartobject**
 * **Step 2**: Create a qnode with a client id and your smart object. And attach your 'ready' and 'registered' event listeners:  
     - **'ready'** event fires when the device is ready, but not yet remotely register to a Server.
     - **'registered'** event fires when registration procedure completes successfully, whicn means your device has joined the network and managed by the Server. After a success of registration, you can take the LWMQN Server as a simple MQTT broker. Your device can subscribe to any topic or publish any topic to the network (if authorized).
-
+<br />
     ```js
     var qnode = new MqttNode('my_foo_client_id', so);
 
