@@ -5,7 +5,7 @@
 Lightweight MQTT machine network ([**LWMQN**](http://lwmqn.github.io)) is an open source project that follows part of [**OMA LWM2M v1.0**](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0) specification to meet the minimum requirements of machine network management.  
 
 ###Server-side and Client-side Libraries:
-   - LWMQN project provides you with this machine-side **mqtt-node** library and a server-side [**mqtt-shepherd**](https://github.com/lwmqn/mqtt-shepherd) library to run your machine network with JavaScript and node.js. 
+   - LWMQN project provides you with this machine-side **mqtt-node** library and a server-side [**mqtt-shepherd**](https://github.com/lwmqn/mqtt-shepherd) library to build your machine network with JavaScript and node.js easily. 
 
 ![LWMQN Network](https://raw.githubusercontent.com/lwmqn/documents/master/media/lwmqn_net.png)
 
@@ -40,9 +40,10 @@ Lightweight MQTT machine network ([**LWMQN**](http://lwmqn.github.io)) is an ope
 ********************************************
 ## 4. Basic Usage
 
-Here is a quick example to show you how to use **mqtt-node** and **smartobject** on your machine node:  
+Here is a quick example to show you how to use **mqtt-node** and **smartobject** on your machine node.  
+<br />
 
-* **Step 1**: Import the modules and initialize two humidity sensors and one custom Object within the smart object `so`:
+* **Step 1**: [Initialize](https://github.com/PeterEB/smartobject#Usage) two humidity sensors and one custom Object within the smart object `so`:
     ```js
     var MqttNode = require('mqtt-node'),
         SmartObject = require('smartobject');
@@ -76,9 +77,10 @@ Here is a quick example to show you how to use **mqtt-node** and **smartobject**
 
 <a name="Step2"></a>
 <br />
-* **Step 2**: Create a qnode with a client id and your smart object. And have your 'ready' and 'registered' event listeners:  
+* **Step 2**: Create a qnode with a client id and your smart object. And attach your 'ready' and 'registered' event listeners:  
     - **'ready'** event fires when the device is ready, but not yet remotely register to a Server.
     - **'registered'** event fires when registration procedure completes successfully, whicn means your device has joined the network and managed by the Server. After a success of registration, you can take the LWMQN Server as a simple MQTT broker. Your device can subscribe to any topic or publish any topic to the network (if authorized).
+
     ```js
     var qnode = new MqttNode('my_foo_client_id', so);
 
@@ -88,7 +90,8 @@ Here is a quick example to show you how to use **mqtt-node** and **smartobject**
     });
 
     qnode.on('registered', function () {
-        // Your qnode is now in the network. This event only fires at the first time of qnode registered to the Server.
+        // Your qnode is now in the network. This event only fires at the first time 
+        // of qnode registering to the Server.
     });
 
     qnode.on('login', function () {
@@ -105,6 +108,7 @@ Here is a quick example to show you how to use **mqtt-node** and **smartobject**
     qnode.connect('mqtt://192.168.0.2');
     ```
 
+<br />
 The following example shows how to operate upon this qnode **at server-side** (please go to [mqtt-shepherd](https://github.com/lwmqn/mqtt-shepherd/wiki#Major) document for details):  
 
 ```js
