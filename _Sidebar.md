@@ -5,7 +5,6 @@
 * [What is LWMQN?](#LWMQN)  
 * [Features](#Features)  
 * [Installation](#Installation)  
-* [Basic Usage](#Basic)  
 
 **Basic Usage**
    * [Step 1](#API_MqttNode)
