@@ -7,9 +7,9 @@
 * [Installation](#Installation)  
 
 **Basic Usage**
-   * [Step 1](#API_MqttNode)
-   * [Step 2](#API_getSmartObject)
-   * [Step 3](#API_getSmartObject)
+   * [Step 1](#API_MqttNode): Init sensors
+   * [Step 2](#API_getSmartObject): Create a client
+   * [Step 3](#API_getSmartObject): Connect to server
 
 **[MqttNodeClass](#MqttNodeClass)**
 * Basic APIs 
