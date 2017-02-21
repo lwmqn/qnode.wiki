@@ -777,12 +777,13 @@ Listener: `function (err) {}`
 * **Most importantly, if there is no `error` event listener attached on qnode, errors will be rethrown to crash your program.**
 
 <a name="Encryption"></a>
-********************************************
 <br />
+********************************************
 ## 6. Message Encryption  
 
 By default, the qnode won't encrypt the message. You can override the encrypt() and decrypt() methods to implement your own message encryption and decryption. If you did, you should implement the encrypt() and decrypt() methods at your Server as well.  
 
+<br />
 ***********************************************
 ### qnode.encrypt(msg, cb)
 Method of encryption. Overridable.  
@@ -792,7 +793,7 @@ Method of encryption. Overridable.
 1. `msg` (_String_ | _Buffer_): The outgoing message.  
 2. `cb` (_Function_): `function (err, encrypted) {}`, the callback you should call and pass the encrypted message to it after encryption.  
   
-
+<br />
 ***********************************************
 ### qnode.decrypt(msg, cb)
 Method of decryption. Overridable.  
@@ -802,6 +803,7 @@ Method of decryption. Overridable.
 1. `msg` (_Buffer_): The incoming message which is a raw buffer.  
 2. `cb` (_Function_): `function (err, decrypted) {}`, the callback you should call and pass the decrypted message to it after decryption.  
   
+<br />
 ***********************************************
 **Encryption/Decryption Example:**  
 
