@@ -47,6 +47,5 @@
 
 **Appendix**
 
-   * [Status Code](#StatusCode)  
    * [Debug Messages](#Debug)
    * [Under the Hood(TBD)](#Hood)
