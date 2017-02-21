@@ -1,5 +1,3 @@
-Welcome to the mqtt-node wiki!
-
 <a name="LWMQN"></a>
 <br />
 ## 1. What is LWMQN
