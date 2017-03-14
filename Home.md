@@ -262,14 +262,15 @@ Connect and register to a LWMQN Server by the given `url`. When succeeds, qnode 
 
 3. `callback` (_Function_): Optional. `function (err, rsp) {}` will be called when connects to a Server successfully. `rsp` is an object with a property `status` to tell the result of connection and registration.
 
-    | rsp.status | Status              | Description                                                                      |
-    |------------|---------------------|----------------------------------------------------------------------------------|
-    | 200        | OK                  | qnode was registered before and the record is successfully renewed on the Server |
-    | 201        | Created             | qnode is a new Client registered to the Server successfully                      |
-    | 400        | BadRequest          | Invalid parameter(s) for registration                                            |
-    | 408        | Timeout             | No response from the Server in 10 secs                                           |
-    | 403        | Forbidden           | There is a duplicate Client exists (`clientId` or `mac` duplicates on the LWMQN Server.)               |
-    | 500        | InternalServerError | The Server has some trouble                                                      |
+    | rsp.status | Status              | Description                                                                        |
+    |------------|---------------------|------------------------------------------------------------------------------------|
+    | 200        | OK                  | qnode was registered before and the record is successfully renewed on the Server   |
+    | 201        | Created             | qnode is a new Client registered to the Server successfully                        |
+    | 400        | BadRequest          | Invalid parameter(s) for registration                                              |
+    | 401        | Unauthorized        | The Server rejects this Client from joining the network                            |
+    | 403        | Forbidden           | There is a duplicate Client exists (`clientId` or `mac` duplicates on the Server)  |
+    | 408        | Timeout             | No response from the Server in 10 secs                                             |
+    | 500        | InternalServerError | The Server has some trouble                                                        |
   
 **Returns:**  
 
@@ -353,8 +354,9 @@ Publish a registering request to the Server. **Every time you invoke connect(), 
     | 200        | OK                  | The Client was registered before and the record is successfully renewed on the Server |
     | 201        | Created             | Registration is successful for this new Client                                        |
     | 400        | BadRequest          | Invalid parameter(s) for registration                                                 |
+    | 401        | Unauthorized        | The Server rejects this Client from joining the network                               |
+    | 403        | Forbidden           | Client Id duplicates on the Server                                                    |
     | 408        | Timeout             | No response from the Server in 10 secs                                                |
-    | 403        | Forbidden           | Client Id duplicates on the LWMQN Server.                                                                   |
     | 500        | InternalServerError | The Server has some trouble                                                           |
 
 **Returns:**  
