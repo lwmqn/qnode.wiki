@@ -858,12 +858,11 @@ Method of identify. Overridable.
 1 `cb` (_Function_): `function (err) {}`, the callback you should call when qnode starts the identifying mode.  
   
 ```js
-// In this example, I simply encrypt the message with a constant password 'mysecrete'.
+// In this example, assume that ledDrive is a handle to control the LED.  
 qnode.identify = function (cb) {
     ledDriver.blink('led1', 10);  // starts to blink a LED to tell people where it is
     cb(null);
 };
-
 ```
 
 <a name="Debug"></a>
