@@ -841,10 +841,35 @@ qnode.decrypt = function (msg, callback) {
 
 ```
 
+<a name="Identify"></a>
+<br />
+********************************************
+## 7. Identifying Mode
+
+The machine node can show a sign, e.g. blinking a LED or buzzing, to let a user know where the machine is located. The qnode implementer can override the identify() method to provide this feature. The default implementation does nothing but always returns a InternalServerError(500) response to the Server which sends the identify command to this qnode.  
+
+<br />
+***********************************************
+### qnode.identify(cb)
+Method of identify. Overridable.  
+
+**Arguments:**  
+
+1 `cb` (_Function_): `function (err) {}`, the callback you should call when qnode starts the identifying mode.  
+  
+```js
+// In this example, I simply encrypt the message with a constant password 'mysecrete'.
+qnode.identify = function (cb) {
+    ledDriver.blink('led1', 10);  // starts to blink a LED to tell people where it is
+    cb(null);
+};
+
+```
+
 <a name="Debug"></a>
 <br />
 ********************************************
-## 7. Debug Messages
+## 8. Debug Messages
 
 Like many node.js modules do, **mqtt-node** utilizes [debug](https://www.npmjs.com/package/debug) module to print out messages that may help in debugging. The namespaces include `mqtt-node`, `mqtt-node:init`, `mqtt-node:request`, and `mqtt-node:msgHdlr`. The `mqtt-node:request` logs requests that qnode sends to the Server, and `mqtt-node:msgHdlr` logs the requests that comes from the Server.  
 
