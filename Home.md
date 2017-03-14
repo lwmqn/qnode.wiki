@@ -144,7 +144,7 @@ Create an instance of `MqttNode` class.
   
 **Arguments:**  
 
-1. `clientId` (_String_): It should be a string and should be unique in the network. If it is not unique, you will get a response of conflict when trying to connect to a LWMQN Server. Using mac address (with a prefix or suffix) as the `clientId` would be a good idea.  
+1. `clientId` (_String_): It should be a string and should be unique in the network. If it is not unique, you will get a forbidden response when trying to connect to a LWMQN Server. Using mac address (with a prefix or suffix) as the `clientId` would be a good idea.  
 2. `so` (_Object_): A smart object that maintains all _Resources_ on the device. This object should be an instance of the [SmartObject](https://github.com/PeterEB/smartobject) class.  
 3. `devAttrs` (_Object_): Optional. An object to describe information about the device. The following table shows details of each property within `devAttrs` object.  
 
@@ -268,7 +268,7 @@ Connect and register to a LWMQN Server by the given `url`. When succeeds, qnode 
     | 201        | Created             | qnode is a new Client registered to the Server successfully                      |
     | 400        | BadRequest          | Invalid parameter(s) for registration                                            |
     | 408        | Timeout             | No response from the Server in 10 secs                                           |
-    | 409        | Conflict            | There is a duplicate Client exists (`clientId` or `mac` conflicts)               |
+    | 403        | Forbidden           | There is a duplicate Client exists (`clientId` or `mac` duplicates on the LWMQN Server.)               |
     | 500        | InternalServerError | The Server has some trouble                                                      |
   
 **Returns:**  
@@ -354,7 +354,7 @@ Publish a registering request to the Server. **Every time you invoke connect(), 
     | 201        | Created             | Registration is successful for this new Client                                        |
     | 400        | BadRequest          | Invalid parameter(s) for registration                                                 |
     | 408        | Timeout             | No response from the Server in 10 secs                                                |
-    | 409        | Conflict            | Client Id conflicts                                                                   |
+    | 403        | Forbidden           | Client Id duplicates on the LWMQN Server.                                                                   |
     | 500        | InternalServerError | The Server has some trouble                                                           |
 
 **Returns:**  
