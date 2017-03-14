@@ -44,6 +44,7 @@
 **Advanced Topics**
 
    * [Message Encryption](#Encryption)  
+   * [Identifying Mode](#Identify)  
 
 **Appendix**
 
