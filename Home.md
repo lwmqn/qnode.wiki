@@ -1,10 +1,12 @@
 <a name="LWMQN"></a>
 <br />
+<img src="https://raw.githubusercontent.com/lwmqn/documents/master/media/mqtt_node.png" align="right" height="96" width="96" />
+
 ## 1. What is LWMQN
 
 Lightweight MQTT machine network ([**LWMQN**](http://lwmqn.github.io)) is an open source project that follows part of [**OMA LWM2M v1.0**](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0) specification to meet the minimum requirements of machine network management.  
 
-###Server-side and Client-side Libraries:
+### Server-side and Client-side Libraries:
    - LWMQN project provides you with this machine-side **mqtt-node** library and a server-side [**mqtt-shepherd**](https://github.com/lwmqn/mqtt-shepherd) library to build your machine network with JavaScript and node.js easily. 
 
 ![LWMQN Network](https://raw.githubusercontent.com/lwmqn/documents/master/media/lwmqn_net.png)
@@ -20,7 +22,9 @@ Lightweight MQTT machine network ([**LWMQN**](http://lwmqn.github.io)) is an ope
 * Auto handles many REQ/RSP things for you. All you have to do is to plan your _Resources_ well.
 
 <br />
+
 #### Acronyms and Abbreviations
+
 * **Server**: LWMQN server  
 * **Client** or **Client Device**: LWMQN client, which is a machine node in the network  
 * **MqttNode**: Class exposed by `require('mqtt-node')`  
@@ -786,7 +790,9 @@ Listener: `function (err) {}`
 By default, the qnode won't encrypt the message. You can override the encrypt() and decrypt() methods to implement your own message encryption and decryption. If you did, you should implement the encrypt() and decrypt() methods at your Server as well.  
 
 <br />
+
 ***********************************************
+
 ### qnode.encrypt(msg, cb)
 Method of encryption. Overridable.  
 
@@ -796,7 +802,9 @@ Method of encryption. Overridable.
 2. `cb` (_Function_): `function (err, encrypted) {}`, the callback you should call and pass the encrypted message to it after encryption.  
   
 <br />
+
 ***********************************************
+
 ### qnode.decrypt(msg, cb)
 Method of decryption. Overridable.  
 
@@ -806,7 +814,9 @@ Method of decryption. Overridable.
 2. `cb` (_Function_): `function (err, decrypted) {}`, the callback you should call and pass the decrypted message to it after decryption.  
   
 <br />
+
 ***********************************************
+
 **Encryption/Decryption Example:**  
 
 ```js
@@ -844,12 +854,15 @@ qnode.decrypt = function (msg, callback) {
 <a name="Identify"></a>
 <br />
 ********************************************
+
 ## 7. Identifying Mode
 
 The machine node can show a sign, e.g. blinking a LED or buzzing, to let a user know where the machine is located. The qnode implementer can override the identify() method to provide this feature. The default implementation does nothing but always returns a InternalServerError(500) response to the Server which sends the identify command to this qnode.  
 
 <br />
+
 ***********************************************
+
 ### qnode.identify(cb)
 Method of identify. Overridable.  
 
